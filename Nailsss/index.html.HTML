@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glam Nails by Diya</title>
+  <style>
+    * { box-sizing: border-box; margin:0; padding:0; font-family: 'Arial', sans-serif; }
+    body { background: #fff0f5; color:#333; line-height:1.6; }
+
+    a { text-decoration: none; color: inherit; }
+
+    /* ===== HEADER HERO ===== */
+    header {
+      height: 90vh;
+      background: url('images/hero.jpg') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+    header::after {
+      content: '';
+      position:absolute;
+      top:0; left:0; width:100%; height:100%;
+      background: rgba(255,20,147,0.4);
+    }
+    header h1 { font-size:3em; z-index:1; }
+    header p { font-size:1.5em; margin:15px 0; z-index:1; }
+    .cta-btn { padding: 15px 30px; background:#ff1493; color:white; font-weight:bold; border:none; border-radius:10px; cursor:pointer; margin-top:15px; z-index:1; transition:0.3s;}
+    .cta-btn:hover { background:#ff69b4; }
+
+    /* ===== NAVIGATION ===== */
+    nav { display:flex; justify-content:center; background:#ff1493; padding:15px; position: sticky; top:0; z-index:1000;}
+    nav a { margin: 0 20px; font-weight:bold; color:white; transition:0.3s; }
+    nav a:hover { text-decoration: underline; }
+
+    /* ===== SECTIONS ===== */
+    section { padding:70px 20px; max-width:1200px; margin:auto; }
+    h2 { color:#ff1493; text-align:center; margin-bottom:40px; font-size:2em; }
+
+    /* ABOUT */
+    #about p { text-align:center; max-width:800px; margin:auto; font-size:1.1em; }
+
+    /* SERVICES */
+    .services { display:flex; flex-wrap:wrap; gap:25px; justify-content:center; }
+    .service-card { background:white; width:250px; border-radius:15px; box-shadow:0 8px 15px rgba(0,0,0,0.1); text-align:center; padding:20px; transition:0.3s; }
+    .service-card:hover { transform: translateY(-5px); box-shadow:0 12px 20px rgba(0,0,0,0.2); }
+    .service-card img { width:100%; height:150px; border-radius:10px; object-fit:cover; }
+    .service-card h3 { margin:15px 0 10px 0; color:#ff1493; }
+    .service-card p { font-size:0.95em; }
+
+    /* GALLERY */
+    .gallery { display:flex; flex-wrap:wrap; gap:20px; justify-content:center; }
+    .gallery img { width:250px; height:180px; object-fit:cover; border-radius:15px; box-shadow:0 5px 10px rgba(0,0,0,0.15); transition:0.3s; }
+    .gallery img:hover { transform: scale(1.05); }
+
+    /* TESTIMONIALS */
+    .testimonials { display:flex; flex-wrap:wrap; gap:25px; justify-content:center; }
+    .testimonial-card { background:white; width:300px; padding:20px; border-radius:15px; box-shadow:0 8px 15px rgba(0,0,0,0.1); text-align:center; font-style:italic; }
+    .testimonial-card h4 { margin-top:15px; font-weight:bold; color:#ff1493; }
+
+    /* CONTACT */
+    #contact p, #contact a { text-align:center; font-size:1.1em; display:block; margin-bottom:10px; }
+    #contact a { color:#ff1493; font-weight:bold; }
+    #contact a:hover { text-decoration:underline; }
+
+    /* FOOTER */
+    footer { text-align:center; padding:25px 10px; background:#ffe4e1; margin-top:50px; font-size:0.95em; color:#555; }
+
+    /* RESPONSIVE */
+    @media (max-width:768px) { .services, .gallery, .testimonials { flex-direction:column; align-items:center; } header h1 { font-size:2.2em; } header p { font-size:1.2em; } }
+  </style>
+</head>
+<body>
+
+  <!-- HERO HEADER -->
+  <header>
+    <h1>Glam Nails by Diya</h1>
+    <p>Expert manicures, pedicures & stunning nail art!</p>
+    <button class="cta-btn" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'});">Book Now</button>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Diya</h2>
+    <p>Hello! I’m Diya, a dedicated nail artist specializing in creative, stylish, and high-quality nail designs. My goal is to give every client beautiful nails that make them feel confident and unique. I love experimenting with colors, textures, and designs for a perfect look!</p>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service-card">
+        <img src="images/menicure.jpg" alt="Manicure">
+        <h3>Manicure</h3>
+        <p>Classic and modern manicures with your choice of polish and nail art designs.</p>
+      </div>
+      <div class="service-card">
+        <img src="images/pedicure.jpg" alt="Pedicure">
+        <h3>Pedicure</h3>
+        <p>Relaxing pedicure sessions with exfoliation, massage, and stylish nail finishes.</p>
+      </div>
+      <div class="service-card">
+        <img src="images/gelnails.jpg" alt="Gel Nails">
+        <h3>Gel Nails</h3>
+        <p>Long-lasting gel nails with vibrant colors, glossy finishes, and custom designs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="images/menicure.jpg" alt="Nail 1">
+      <img src="images/pedicure.jpg" alt="Nail 2">
+      <img src="images/gelnails.jpg" alt="Nail 3">
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <h2>What Clients Say</h2>
+    <div class="testimonials">
+      <div class="testimonial-card">"Diya did an amazing job! My nails have never looked better."<h4>- Sarah K.</h4></div>
+      <div class="testimonial-card">"Professional and creative. I love my gel nails!"<h4>- Emily R.</h4></div>
+      <div class="testimonial-card">"Friendly, talented, and super detailed. Highly recommend!"<h4>- Jessica M.</h4></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact & Book</h2>
+    <p>Call or message Diya to book your appointment:</p>
+    <p>📞 +1 (123) 456-7890</p>
+    <p>Follow on Instagram: <a href="https://instagram.com/yourfriendsnails" target="_blank">@yourfriendsnails</a></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Glam Nails by Diya</p>
+  </footer>
+
+</body>
+</html>
